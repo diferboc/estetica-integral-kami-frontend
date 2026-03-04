@@ -1,0 +1,288 @@
+/* ================================================= */
+/* RESET GLOBAL */
+/* ================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* ================================================= */
+/* VARIABLES */
+/* ================================================= */
+
+:root {
+  --primary: #e91e63;
+  --primary-dark: #c2185b;
+  --secondary: #f06292;
+  --background: #f7f9fc;
+  --card-bg: #ffffff;
+  --border: #e4e7ec;
+  --text-light: #777;
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+/* ================================================= */
+/* NAVBAR (HEADER SUPERIOR) */
+/* ================================================= */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background: var(--card-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  z-index: 1000;
+}
+
+.navbar-logo {
+  height: 55px;
+  object-fit: contain;
+}
+
+/* ================================================= */
+/* FOOTER (BOTTOM NAV) */
+/* ================================================= */
+
+nav.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 95px;
+  background: var(--card-bg);
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 -4px 14px rgba(0, 0, 0, 0.05);
+  z-index: 1000;
+}
+
+nav.bottom-nav a {
+  text-decoration: none;
+  color: var(--text-light);
+  font-size: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+nav.bottom-nav a.active {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.nav-icon {
+  font-size: 22px;
+  margin-bottom: 4px;
+}
+
+/* ================================================= */
+/* ESPACIADO PARA QUE NO SE ENCIME */
+/* ================================================= */
+
+.has-bottom-nav {
+  padding-top: 110px;
+  padding-bottom: 120px;
+}
+
+.container {
+  padding: 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* ================================================= */
+/* CARDS */
+/* ================================================= */
+
+.card {
+  background: var(--card-bg);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  margin-bottom: 20px;
+}
+
+.small-card {
+  text-align: center;
+  padding: 25px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.stat-num {
+  font-size: 1.9rem;
+  font-weight: bold;
+  color: var(--primary);
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* ================================================= */
+/* BOTONES */
+/* ================================================= */
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-secondary {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--secondary);
+  color: white;
+  text-decoration: none;
+  margin-bottom: 15px;
+  transition: 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: #ec407a;
+}
+
+/* ================================================= */
+/* LOGIN */
+/* ================================================= */
+
+.centered {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-card {
+  padding: 30px;
+  text-align: center;
+}
+
+.logo-wrapper {
+  margin-bottom: 20px;
+}
+
+.logo-wrapper img {
+  width: 170px;
+  object-fit: contain;
+}
+
+.field {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.field label {
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 11px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.field input:focus {
+  border-color: var(--primary);
+}
+
+/* ================================================= */
+/* TABLAS */
+/* ================================================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f4f6fa;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  font-size: 0.9rem;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  font-weight: 600;
+  color: #555;
+}
+
+tr:hover {
+  background-color: #fafafa;
+}
+
+/* ================================================= */
+/* RESPONSIVE */
+/* ================================================= */
+
+@media (max-width: 768px) {
+
+  .navbar {
+    height: 80px;
+  }
+
+  nav.bottom-nav {
+    height: 85px;
+  }
+
+  .has-bottom-nav {
+    padding-top: 100px;
+    padding-bottom: 110px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
